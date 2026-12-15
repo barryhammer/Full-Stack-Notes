@@ -1,4 +1,4 @@
-# Full Stack AI For Dummies
+# Full Stack AI Notes
 
 **Full-stack development and applied AI — student reference handbook**
 
@@ -466,23 +466,18 @@ Click a chapter or any nested section. Every heading in the handbook is linked b
 
 <a id="section-introduction"></a>
 ## Introduction
-
-
-This independent learning handbook is intended for students beginning full-stack development and applied AI. It is a reference, not an official Developers Institute course publication.
+This independent learning handbook is intended for Developers Institute students beginning full-stack development and applied AI. It is a reference, not an official Developers Institute course publication.
 
 A full-stack application combines the visible user interface, backend services, data storage and external integrations. A developer should understand how requests move through these layers, even when specializing in one of them.
 
 
 <a id="section-how-to-use-this-handbook"></a>
 ### How to use this handbook
-
-
 Read the foundational chapters in order. Run the short examples in a separate project folder, change their inputs, and inspect the results. Return to individual reference tables when working on a larger project. The final two walkthroughs provide complete starter projects that integrate the earlier concepts.
 
 
 <a id="section-frontend-and-backend-responsibilities"></a>
 ### Frontend and backend responsibilities
-
 
 | Layer | Responsibility |
 | --- | --- |
@@ -494,11 +489,8 @@ Read the foundational chapters in order. Run the short examples in a separate pr
 
 The purpose of these chapters is to learn a transferable development process, rather than memorize every library or framework.
 
-
-
 <a id="section-development-environment-setup"></a>
 ## Development Environment Setup
-
 
 Because we will be going through many different topics and using many different tools, you should prepare yourself by setting up the following tools. We will discuss these tools in more detail as we go through them.
 - **Python**:      Python is a versatile and beginner-friendly programming language. It is used for everything from learning how to code to powering machine learning and AI applications.
@@ -533,11 +525,8 @@ Sign in to GitHub or create an account if you do not have one. You can then crea
 
 - **Terminal or Command Prompt?**: Each machine has a built-in text-based command-line shell that lets you run commands, manage files, troubleshoot issues, and automate tasks with `batch` (.bat) scripts. What you have depends on your machine. Windows users can open a Command Prompt with *Window+cmd*. Mac users can open Terminal on their machines. For the purposes of this document, the term **Terminal** will be used for both.
 
-
-
 <a id="section-how-the-technologies-work-together"></a>
 ## How the Technologies Work Together
-
 
 We will be discussing many different topics over the coming weeks, including topics that will seem strange when you first use them. The following text is given here to give you an idea how everything works together, and where the end-goal will be.
 
@@ -562,7 +551,6 @@ We will be discussing many different topics over the coming weeks, including top
 *JSON*. JSON is a text format for exchanging structured data. It represents values such as strings, numbers, booleans, arrays, and objects. The browser could send a question as {"question": "What is tokenization?"}, then receive an answer and a list of sources in JSON. Both Python and JavaScript can convert between JSON text and their own data structures.
 
 **APIs**. An API defines how one piece of software can request something from another. In a web API, an endpoint is a URL and HTTP method you use for a particular operation. For example, the study assistant might use GET /api/notes to read notes and POST /api/questions to submit a question. The browser uses fetch() to make the request, and the server sends back an HTTP status code and, often, a JSON response.
-
 
 <a id="section-adding-language-and-ai-features"></a>
 ### Adding language and AI features
@@ -595,11 +583,8 @@ We will be discussing many different topics over the coming weeks, including top
 
 **Using AI assistants effectively**. Use AI as a tutor, debugging partner, and code reviewer. Start by stating the goal, what you tried, and what you expected to happen. Paste the smallest relevant code sample and the exact error, with credentials and personal data removed. Ask for one hint at a time when you’re learning, or for the smallest proposed fix and a test case when you’re debugging. Before keeping generated code, run it, test a normal input and an edge case, and explain in your own words why it works. A useful prompt is “Help me debug this one step at a time. Give me one thing to inspect first, wait for my result, and show the full fix only if I ask.”
 
-
-
 <a id="section-python-basics"></a>
 ## Python Basics
-
 
 Python is often a first programming language because its syntax is easy to read and you can write useful programs with just a few lines.
 
